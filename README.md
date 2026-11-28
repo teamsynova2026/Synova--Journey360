@@ -4,7 +4,7 @@
 
 Journey360 connects employee lifecycle workflows and brings their findings together for HR review. The project covers Recruitment, Onboarding, Learning and Development, Performance Appraisal, Employee Engagement, Growth and Exit–Thrive.
 
-The prototype uses synthetic employee records, n8n workflows and consolidated reporting. A project website presents the work, while a Lovable interface connected to Supabase provides a dashboard for combined results.
+The prototype uses synthetic employee records, n8n workflows and consolidated reporting. The project website was created using **Google Stitch and Google AI Studio**. A separate **Lovable dashboard connected to Supabase** presents combined workflow results.
 
 **AI recommends. HR and managers decide.**
 
@@ -54,7 +54,7 @@ Anitha built a recruitment workflow that organises candidate information and pre
 
 **Responsibility:** Identify pending onboarding checklist and probation activities.
 
-Anjali built the onboarding workflow and contributed to the project website. She connected employee, recruitment and onboarding records, defined follow-up conditions and structured employee-level findings.
+Anjali built the onboarding workflow and created the project website using **Google Stitch and Google AI Studio**. She connected employee, recruitment and onboarding records, defined follow-up conditions and structured employee-level findings.
 
 **Output and value:** HR can review pending joining activities. The project website presents Journey360 and its work.
 
@@ -108,6 +108,14 @@ Chetana connected six modules, passed a common run ID and report date, and colle
 
 The KRA describes six connected modules; Growth and Exit–Thrive are described separately above to explain their different functions. The final n8n export determines the exact module boundaries and execution order.
 
+## Project website
+
+**Owner: Anjali Yadavalli**
+
+The project website was created using **Google Stitch and Google AI Studio**. It introduces Journey360, explains the employee lifecycle workflows and presents the project.
+
+The separate **Lovable dashboard**, connected to **Supabase**, displays combined workflow details and reports.
+
 ## Connected architecture
 
 The following is a logical overview of the project's components rather than an exact execution diagram.
@@ -128,7 +136,7 @@ flowchart TD
 - **Employee ID** links employee master details with lifecycle records.
 - **Common run ID and report date** associate findings with the combined workflow run.
 - **Workflow-wise findings** preserve the source module when results are consolidated.
-- **Project website:** Anjali's contribution presents the project.
+- **Project website:** Anjali used Google Stitch and Google AI Studio to present the project.
 - **Lovable dashboard interface:** Chetana's contribution presents combined information through the Supabase connection.
 
 ## Tools and implementation
@@ -141,6 +149,8 @@ flowchart TD
 | Email integration | Present workflow findings for review; the demonstrated offboarding flow creates a Gmail draft |
 | Supabase | Store combined reporting data |
 | Lovable | Provide the dashboard interface |
+| Google Stitch | Project website design |
+| Google AI Studio | Project website creation alongside Google Stitch |
 | GenAI | AI-assisted summaries in Performance Appraisal, with human review |
 
 The team KRA also lists ChatGPT, Claude, Gemini, Groq, Google Stitch, Google AI Studio, Vercel and Gamma in its AI toolkit. This list does not imply that every tool runs in every module; consult module configuration for specific model and service dependencies.
